@@ -1,0 +1,86 @@
+.hero {
+  text-align: center;
+  min-height: min(100px, 50svh);
+  background: #e5e1d7;
+}
+
+.hero-content {
+  width: min(100%, 1120px);
+  margin: auto;
+  padding: 0px 0 22px;
+  background: #e5e1d7;
+}
+
+.hero h1 {
+  margin: 22px 0 0px -0.07em;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 100px;
+  font-weight: 500;
+  letter-spacing: -0.095em;
+  line-height: 0.82;
+  background: #e5e1d7;
+}
+
+.hero-content a {
+  margin: 0px 0 0px -0.07em;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 100px;
+  font-weight: 500;
+  letter-spacing: -0.095em;
+  line-height: 0.82;
+  background: #e5e1d7;
+  text-decoration: none;
+  color: black;
+}
+
+.hero p {
+  margin: 22px 0 22px -0.07em;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: -0.095em;
+  line-height: 0.82;
+}
+
+
+.project-grid {
+  display: grid;
+  width: min(100%, 1260px);
+  margin-inline: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  justify-items: center;
+  align-items: center;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  max-height: 100%;
+  margin: 0;
+  object-fit: contain;
+}
+
+
+.image1 {
+  grid-column: 1;
+  grid-row: 1;
+  margin-top: 30px;
+}
+
+.image2 {
+  grid-column: 2;
+  grid-row: 1;
+  margin-top: 30px;
+}
+
+.image3 {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.image4 {
+  grid-column: 2;
+  grid-row: 2;
+}

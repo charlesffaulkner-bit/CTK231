@@ -1,0 +1,59 @@
+.hero {
+  text-align: center;
+  min-height: min(100px, 50svh);
+  background: #e5e1d7;
+}
+
+.hero-content {
+  width: min(100%, 1120px);
+  margin: auto;
+  padding: 0px 0 22px;
+  background: #e5e1d7;
+}
+
+.hero h1 {
+  margin: 22px 0 0px -0.07em;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 100px;
+  font-weight: 500;
+  letter-spacing: -0.095em;
+  line-height: 0.82;
+  background: #e5e1d7;
+}
+
+.hero-content a {
+  margin: 0px 0 0px -0.07em;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 100px;
+  font-weight: 500;
+  letter-spacing: -0.095em;
+  line-height: 0.82;
+  background: #e5e1d7;
+  text-decoration: none;
+  color: black;
+}
+
+.hero p {
+  margin: 22px 0 22px -0.07em;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: -0.095em;
+  line-height: 0.82;
+}
+
+.contact {
+  text-align: center;
+  min-height: min(100px, 50svh);
+  background: #e5e1d7;
+  margin: 22px 0 22px -0.07em;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+  line-height: 0.82;
+}
+
+.contact p {
+padding: 22px 0 22px;
+}
